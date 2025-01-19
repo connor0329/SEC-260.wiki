@@ -20,9 +20,34 @@
 
 ### **1. Setting up HTTP**
 
-**Enabling HTTP Daemon**
+**Downloading HTTP**
 
 * First download Apache/HTTP 
    *  dnf install -y httpd 
+
+**Enabling HTTP Daemon to start on boot, starting the Apache service, and checking its status**
+
 * Type the following
-* systemctl enable httpd && systemctl start httpd && systemctl status httpd | grep -i “active”
+   * systemctl enable httpd && systemctl start httpd && systemctl status httpd | grep -i “active”
+
+**Allowing HTTP through the firewall**
+
+* Type the following
+   * firewall-cmd --permanent --add-port=80/tcp
+* Reload the firewall
+   * firewall-cmd --reload
+* Verify that firewall is open
+   * firewall-cmd --query-port=80/tcp
+
+**Testing the Server**
+
+* Type the following 
+   *  curl -s http://10.0.17.15 | grep -i "powered by rocky linux" 
+* Preparing Rocky to use applications like a web browser by installing some needed packages
+   * dnf install -y dnf-plugins-core
+   * dnf install -y epel-release
+   * dnf config-manager --set-enabled powertools
+   * dnf update -y
+   * dnf install -y lynx
+
+
