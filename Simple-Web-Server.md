@@ -39,7 +39,7 @@
 * Verify that firewall is open
    * firewall-cmd --query-port=80/tcp
 
-**Testing the Server**
+### **2. Testing the Server**
 
 * Type the following 
    *  curl -s http://10.0.17.15 | grep -i "powered by rocky linux" 
