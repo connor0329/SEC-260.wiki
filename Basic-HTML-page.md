@@ -7,9 +7,10 @@
 * Use vi to create a file called "index.html"
    * sudo vi index.hmtl
 * Type in the "index.hmtl" file the following
-<html>
 
-<head>
+"<html>"
+
+"<head>"
 
 <title>
 
