@@ -42,6 +42,8 @@ EX:
 
 ![image](https://github.com/user-attachments/assets/b69dade8-52f4-470a-9ac0-50939e97f35a)
 
+* Do this for each directory (locations, about, and specials) as well as the areas within locations (burlington, berlin, detroit, montreal)
+
 
 ### **Adding a absolute link in the HTML (/var/www/html) directory**
 
