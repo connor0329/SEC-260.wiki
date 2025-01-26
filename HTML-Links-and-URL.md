@@ -30,6 +30,7 @@ EX:
 * Go to the about directory, "cd /var/www/html/about"
 * Type "sudo vi index.html"
 * Fill out like this:
+
 ![image](https://github.com/user-attachments/assets/bf1daa2c-4dd3-41b0-87ce-9664213c7783)
 
 ### **Adding relative links in the HTML (/var/www/html) directory**
