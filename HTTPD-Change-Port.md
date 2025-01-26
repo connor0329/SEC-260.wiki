@@ -17,4 +17,5 @@ Changing the port number Apache (HTTPD) listens on via the config file
 
 * Add a rule to allow traffic on port "8008", "sudo firewall-cmd --permanent --add-port=8008/tcp"
 * Reload the firewall to apply the changes, "sudo firewall-cmd --reload"
-* Confirm the firewall was added, ""
+* Confirm the firewall was added, "sudo firewall-cmd --list-ports"
+
