@@ -8,21 +8,13 @@
    * sudo vi index.hmtl
 * Type in the "index.hmtl" file the following
 
-"<html>"
-
-"<head>"
-
+<html>
+<head>
 <title>
-
 Title goes here
-
 </title>
-
 </head>
-
 <body>
-
 stuff goes here
-
 </body>
 </html>
