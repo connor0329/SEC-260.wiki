@@ -8,7 +8,7 @@
 
 * After telnet is installed type "telnet 10.0.15.17 8008"
 * Once says "connected to 10.0.15.17", type:
-Get / HTTP/1.1
+GET / HTTP/1.1
 Host 10.0.15.17
 * Make sure to hit enter twice after typing the above
 
@@ -20,7 +20,7 @@ Host 10.0.15.17
 
 **Using netcat to query the web server for what methods it supports**
 
-* Type "echo -ne "HEAD / HTTP/1.1\r\nHost: 10.0.17.15 \r\n\r\n" | nc 10.0.17.15 8008"
+* Type "echo -e "OPTIONS / HTTP/1.1\r\nHost: 10.0.17.15\r\nConnection: close\r\n\r\n" | nc 10.0.17.15 8008"
 
 ### **Using the curl command to connect to the web server and retrieve the web page**
 
