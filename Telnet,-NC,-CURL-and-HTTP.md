@@ -16,11 +16,18 @@ Host 10.0.15.17
 
 **Download netcat**
 
-* Type "sudo dnf install netcat"
+* Type "sudo dnf install nc -y"
 
 **Using netcat to query the web server for what methods it supports**
 
-* Type nc -zv 10.0.17.15 8008, should say connection succeeded 
-* To query the web serve type, "OPTIONS / HTTP/1.1\r\nHost: <server_domain>\r\n\r\n"
+* Type "echo -ne "HEAD / HTTP/1.1\r\nHost: 10.0.17.15 \r\n\r\n" | nc 10.0.17.15 8008"
 
+### **Using the curl command to connect to the web server and retrieve the web page**
 
+**Install curl**
+
+* Type "sudo dnf install curl -y"
+
+**Connecting to the web server and retrieving the web page**
+
+* Type "curl http://10.0.17.15:8008/"
