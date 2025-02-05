@@ -26,6 +26,25 @@
 <img width="1352" alt="image" src="https://github.com/user-attachments/assets/492b470a-ecb1-4dde-bef7-2d6a23198661" />
 
 
-### ****
+### **What details can you find in the server certificate, such as, validity date, certificate authority (issuer), public key**
 
+**Validity Date**
+
+* Specifies the time period during which the certificate is valid and trusted
+
+<img width="1393" alt="image" src="https://github.com/user-attachments/assets/3a2a292d-32d8-49ff-a68b-281a0634b5d9" />
+
+**Certificate Authority (Issuer)**
+
+* The trusted organization that issues and signs the TLS certificate
+   * Verifies the identity of the website and ensures secure communication
+
+<img width="1408" alt="image" src="https://github.com/user-attachments/assets/e9c03e3b-a1e0-4265-b351-dcb810eaa054" />
+
+**Public Key**
+
+* Part of the TLS certificate that is used for encryption
+   * Helps secure data by allowing the client to encrypt information that only the server can decrypt using its private key
+
+<img width="1424" alt="image" src="https://github.com/user-attachments/assets/d94972d7-73ee-4deb-9380-69d5aa7a29f9" />
 
