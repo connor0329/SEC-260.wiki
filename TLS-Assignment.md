@@ -18,6 +18,7 @@
 
 <img width="1376" alt="image" src="https://github.com/user-attachments/assets/d29a5662-0197-4380-9f47-e8c2fbeac3f0" />
 
+
 **Certificate Exchange**
 
 * The Server sends its TLS certificate to prove its identity
