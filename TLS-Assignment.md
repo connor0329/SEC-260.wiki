@@ -12,12 +12,11 @@
 
 * The TLS handshake starts by sending a "Client Hello" to the server
 
-<img width="1213" alt="image" src="https://github.com/user-attachments/assets/508e4920-d5a0-4210-ab6c-6bfe2e046317" />
+<img width="1363" alt="image" src="https://github.com/user-attachments/assets/b266323b-948a-4af8-bfef-bff9ed834617" />
 
 * The server then sends a response with "Server Hello" to the client
 
-<img width="1412" alt="image" src="https://github.com/user-attachments/assets/420051b1-930f-40fc-9ac5-a8c6c9fa4bfd" />
-
+<img width="1376" alt="image" src="https://github.com/user-attachments/assets/d29a5662-0197-4380-9f47-e8c2fbeac3f0" />
 
 **Certificate Exchange**
 
@@ -25,5 +24,8 @@
 * It comes after the "Server Hello" packet and says "certificate" in the info tab
 
 <img width="1352" alt="image" src="https://github.com/user-attachments/assets/492b470a-ecb1-4dde-bef7-2d6a23198661" />
+
+
+### ****
 
 
