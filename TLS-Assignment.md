@@ -19,8 +19,11 @@
 <img width="1412" alt="image" src="https://github.com/user-attachments/assets/420051b1-930f-40fc-9ac5-a8c6c9fa4bfd" />
 
 
-**Certificate Exchnage**
+**Certificate Exchange**
 
-*
+* The Server sends its TLS certificate to prove its identity
+* It comes after the "Server Hello" packet and says "certificate" in the info tab
+
+<img width="1352" alt="image" src="https://github.com/user-attachments/assets/492b470a-ecb1-4dde-bef7-2d6a23198661" />
 
 
