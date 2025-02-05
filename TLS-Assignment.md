@@ -48,3 +48,10 @@
 
 <img width="1424" alt="image" src="https://github.com/user-attachments/assets/d94972d7-73ee-4deb-9380-69d5aa7a29f9" />
 
+
+### **Important Information**
+
+**What is TLS and what is it used for**
+
+* TLS is a security protocol that encrypts data to protect online communication
+* It is used to secure websites (HTTPS), emails, messaging, and other internet services 
