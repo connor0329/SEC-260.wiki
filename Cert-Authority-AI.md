@@ -48,7 +48,7 @@
 * serial: maintains certificate serial numbers
    * "echo 1000" writes the value 1000 to the serial file
    * The serial number starts at 1000 and increments with each new certificate issued by the CA
-* 
+* ca.key: Private key for CA
 
 ### **Why does the CA need a private key**
 
@@ -66,4 +66,18 @@
 
 ### **What is openssl**
 
-* 
+* OpenSSL is an open-source software library and command-line tool that provides functions for secure communication over computer networks
+* Key features of OpenSSL are:
+   * Encryption and Decryption of data
+   * Digital signatures and certificate management
+   * Generation of Public and Private Keys
+   * Creation and Verification of SSL/TLS certificates
+OpenSSL is used for:
+   * Enabling HTTPS for secure browsing 
+   * Securing email communications
+   * Managing SSL/TLS certificates for servers
+   * Implementing secure connections in applications 
+* The OpenSSL toolkit has three main components 
+   * libcrypto: A library providing general purpose cryptographic functions 
+   * libssl: A library implementing the SSL and TLS protocols
+   * A command line utility for performing cryptographic tasks 
