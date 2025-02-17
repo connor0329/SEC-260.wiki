@@ -12,9 +12,7 @@
 * Generate the CA's private key
   * openssl genrsa -out /root/ca/private/ca.key 4096
 * Generate a self signed certificate valid for 10 years with "Joyce310" as the specified organization, unit, and common
-   * openssl req -new -x509 -key /root/ca/private/ca.key -out 
-   * /root/ca/certs/ca.crt -days 3650 -subj 
-   * "/O=Joyce310/OU=Joyce310/CN=Joyce310"
+   * openssl req -new -x509 -key /root/ca/private/ca.key -out /root/ca/certs/ca.crt -days 3650 -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"
 
 
 # Important Facts
@@ -88,3 +86,5 @@
    * A command line utility for performing cryptographic tasks 
 
 # Specific Commands 
+
+* [openssl req -new -x509 -key /root/ca/private/ca.key -out /root/ca/certs/ca.crt -days 3650 -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310](#certificate-authority)
