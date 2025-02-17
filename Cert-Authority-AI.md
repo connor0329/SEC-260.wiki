@@ -19,7 +19,8 @@
 * Generate a private key for the web server
    * openssl genrsa -out /root/websrv.key 2048
 * Generate a Certificate Signing Request (CSR) with the same organization, unit, and common name as the CA
-   * 
+   * openssl req -new -key /root/websrv.key -out /root/websrv.csr -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"
+
 
 
 
@@ -113,12 +114,13 @@
 ### **Why do we use the same organization, unit, and common in both the CA's certificate and the Web Servers CSR**
 
 # Specific Commands 
-[CA Commands](#certificate-authority-ca-step-1)
+[CA Commands Step 1](#certificate-authority-ca-step-1)
 
 **openssl genrsa -out /root/ca/private/ca.key 4096**
 * 
 **openssl req -new -x509 -key /root/ca/private/ca.key -out /root/ca/certs/ca.crt -days 3650 -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"**
 
-[Web Server Command](#web-server-rocky-step-2)
+[Web Server Command Step 2](#web-server-rocky-step-2)
 
 **openssl genrsa -out /root/websrv.key 2048**
+**openssl req -new -key /root/websrv.key -out /root/websrv.csr -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"**
