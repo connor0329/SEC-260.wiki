@@ -6,7 +6,10 @@
    * User: root, Password: Ch@mpl@1n!22
 * Create a directory structure for the CA (Certificate Authority)
    * mkdir -p /root/ca/{certs,crl,newcerts,private}
-* 
+* Create necessary files which are used to track issued certificates
+  * touch /root/ca/index.txt
+  * echo 1000 > /root/ca/serial
+* Generate the CA's private key
 
 
 # Important Facts
@@ -29,6 +32,25 @@
 
 3. Issuing a signed digital certificate for the web server
 
-### **What are the directories for and how are they used**
+### **What are the directories in CA for and how are they used**
 
+* /root/ca: Main directory for all CA related files
+* Private: Stores the CA's private key
+* Certs: Contains issued certificates
+* Newcerts: Stores newly generated certificates
+* crl: Used to store Certificate Revocation Lists
 * The -p flag in the directory construction command, ensure the /root/ca directory is created and then creates the subdirectories, "{certs,crl,newcerts,private}" within it 
+
+### **What are the necessary files for**
+
+* index.txt: to track issued certificates
+* serial: maintains certificate serial numbers
+
+* "echo 1000" writes the value 1000 to the serial file
+   * The serial number starts at 1000 and increments with each new certificate issued by the CA
+
+### **Why does the CA need a private key**
+
+* Signing Certificates: The CA uses its private key to sign certificates it issues, which validates their authenticity 
+* Creating Trust: The CA's signature, generated with its private key, establishes trust in the certificate it issues
+* Enabling Encryption: 
