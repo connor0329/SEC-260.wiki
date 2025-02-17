@@ -14,7 +14,7 @@
 * Generate a self signed certificate valid for 10 years with "Joyce310" as the specified organization, unit, and common
    * openssl req -new -x509 -key /root/ca/private/ca.key -out /root/ca/certs/ca.crt -days 3650 -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"
 
-### **Web Server (rocky)**
+### **Web Server (rocky) Step 2**
 
 * Generate a private key for the web server
    * openssl genrsa -out /root/websrv.key 2048
@@ -113,12 +113,12 @@
 ### **Why do we use the same organization, unit, and common in both the CA's certificate and the Web Servers CSR**
 
 # Specific Commands 
-[CA Commands](#certificate-authority)
+[CA Commands](#certificate-authority-ca-step-1)
 
 **openssl genrsa -out /root/ca/private/ca.key 4096**
 * 
 **openssl req -new -x509 -key /root/ca/private/ca.key -out /root/ca/certs/ca.crt -days 3650 -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"**
 
-[Web Server Command](#web-server-rocky)
+[Web Server Command](#web-server-rocky-step-2)
 
 **openssl genrsa -out /root/websrv.key 2048**
