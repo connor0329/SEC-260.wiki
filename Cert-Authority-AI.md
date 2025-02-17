@@ -57,6 +57,7 @@
    * "echo 1000" writes the value 1000 to the serial file
    * The serial number starts at 1000 and increments with each new certificate issued by the CA
 * ca.key: Private key for CA
+* ca.crt: CA certificate
 
 ### **Why does the CA need a private key**
 
@@ -99,9 +100,17 @@
    * Digital Signatures: The private key signs the data during the SSL/TLS connection, ensuring data integrity
    * Decryption: In some cases, the private key can be used to decrypt data that was encrypted using the server's public key
 
+### **What is a CSR and how is it being used in the lab**
+
+* 
+
 # Specific Commands 
 [CA Commands](#certificate-authority)
+
+**openssl genrsa -out /root/ca/private/ca.key 4096**
+
 **openssl genrsa -out /root/ca/private/ca.key 4096**
 * 
 **openssl req -new -x509 -key /root/ca/private/ca.key -out /root/ca/certs/ca.crt -days 3650 -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"**
-*
+
+[Web Server Command](#web-server-(rocky))
