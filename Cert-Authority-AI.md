@@ -114,3 +114,5 @@
 **openssl req -new -x509 -key /root/ca/private/ca.key -out /root/ca/certs/ca.crt -days 3650 -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"**
 
 [Web Server Command](#web-server-rocky)
+
+**openssl genrsa -out /root/websrv.key 2048**
