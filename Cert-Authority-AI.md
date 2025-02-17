@@ -27,6 +27,7 @@
 
 ### **Certificate Authority (CA) Step 3**
 
+* Edit the OpenSSL config file to 
 * Sign the CSR and create a certificate valid for 1 year
    * openssl ca -in /root/ca/websrv.csr -out /root/ca/websrv.crt -days 365
 
