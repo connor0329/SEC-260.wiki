@@ -25,7 +25,7 @@
    * scp /root/websrv.csr root@:10.0.17.51/root/ca
    * It will ask for the CA server's password, "Ch@mpl@1n!22"
 
-##**Certificate Authority (CA) Step 3**##
+### **Certificate Authority (CA) Step 3**
 
 * Sign the CSR and create a certificate valid for 1 year
    * openssl ca -in /root/ca/websrv.csr -out /root/ca/websrv.crt -days 365
@@ -71,6 +71,8 @@
    * The serial number starts at 1000 and increments with each new certificate issued by the CA
 * ca.key: Private key for CA
 * ca.crt: CA certificate
+* websrv.key: Private key for the server
+* websrv.csr: Certificate Signing Request (CSR) for the server
 
 ### **Why does the CA need a private key**
 
@@ -121,7 +123,7 @@
    * Transfer: The CSR is then transferred from the web server to the CA (Host 2) 
    * Signing: On the CA server, the CSR is used to generate and sign a digital certificate for the web server
 
-### **Why do we use the same organization, unit, and common in both the CA's certificate and the Web Servers CSR**
+ 
 
 # Specific Commands 
 [CA Commands Step 1](#certificate-authority-ca-step-1)
@@ -135,3 +137,8 @@
 **openssl genrsa -out /root/websrv.key 2048**
 **openssl req -new -key /root/websrv.key -out /root/websrv.csr -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"**
 **scp /root/websrv.csr root@:10.0.17.51/root/ca**
+
+[CA Commands Step 3](#certificate-authority-ca-step-3)
+
+**openssl ca -in /root/ca/websrv.csr -out /root/ca/websrv.crt -days 365**
+**scp /root/ca/websrv.crt root@WEB_SERVER_IP:/root/**
