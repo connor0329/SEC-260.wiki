@@ -1,6 +1,6 @@
 # Lab
 
-### **Certificate Authority (CA)**
+### **Certificate Authority (CA) Step 1**
 
 * Launch CA 
    * User: root, Password: Ch@mpl@1n!22
@@ -18,6 +18,8 @@
 
 * Generate a private key for the web server
    * openssl genrsa -out /root/websrv.key 2048
+* Generate a Certificate Signing Request (CSR) with the same organization, unit, and common name as the CA
+   * 
 
 
 
@@ -100,14 +102,18 @@
    * Digital Signatures: The private key signs the data during the SSL/TLS connection, ensuring data integrity
    * Decryption: In some cases, the private key can be used to decrypt data that was encrypted using the server's public key
 
-### **What is a CSR and how is it being used in the lab**
+### **What is a Certificate Signing Request (CSR) and how is it being used in the lab**
 
-* 
+* A Certificate Signing Request (CSR) is an encoded message sent from an application to a CA to apply for a digital certificate
+* How CSR is used in the lab
+   * Generation: The CSR is created on the web server (Host 1) using the OpenSSL command
+   * Transfer: The CSR is then transferred from the web server to the CA (Host 2) 
+   * Signing: On the CA server, the CSR is used to generate and sign a digital certificate for the web server
+
+### **Why do we use the same organization, unit, and common in both the CA's certificate and the Web Servers CSR**
 
 # Specific Commands 
 [CA Commands](#certificate-authority)
-
-**openssl genrsa -out /root/ca/private/ca.key 4096**
 
 **openssl genrsa -out /root/ca/private/ca.key 4096**
 * 
