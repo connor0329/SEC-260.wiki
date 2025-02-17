@@ -1,6 +1,6 @@
 # Lab
 
-### **Certificate Authority**
+### **Certificate Authority (CA)**
 
 * Launch CA 
    * User: root, Password: Ch@mpl@1n!22
@@ -13,6 +13,12 @@
   * openssl genrsa -out /root/ca/private/ca.key 4096
 * Generate a self signed certificate valid for 10 years with "Joyce310" as the specified organization, unit, and common
    * openssl req -new -x509 -key /root/ca/private/ca.key -out /root/ca/certs/ca.crt -days 3650 -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"
+
+### **Web Server (rocky)**
+
+* Generate a private key for the web server
+   * openssl genrsa -out /root/websrv.key 2048
+
 
 
 # Important Facts
@@ -85,6 +91,17 @@
    * libssl: A library implementing the SSL and TLS protocols
    * A command line utility for performing cryptographic tasks 
 
-# Specific Commands 
+### **Why does the web server need a private key**
 
-* [openssl req -new -x509 -key /root/ca/private/ca.key -out /root/ca/certs/ca.crt -days 3650 -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310](#certificate-authority)
+* The web server needs a private key for several purposes in SSL/TLS communication
+   * Authentication: The private keys proves the web server's identity during the SSL/TLS handshake, it shows that the server owns the corresponding public key in its SSL/TLS certificate
+   * Key Exchange: During the handshake, the private key is used to securely establish a shared symmetric key for encrypting the session data
+   * Digital Signatures: The private key signs the data during the SSL/TLS connection, ensuring data integrity
+   * Decryption: In some cases, the private key can be used to decrypt data that was encrypted using the server's public key
+
+# Specific Commands 
+[CA Commands](#certificate-authority)
+**openssl genrsa -out /root/ca/private/ca.key 4096**
+* 
+**openssl req -new -x509 -key /root/ca/private/ca.key -out /root/ca/certs/ca.crt -days 3650 -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"**
+*
