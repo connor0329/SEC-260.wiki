@@ -20,6 +20,16 @@
    * openssl genrsa -out /root/websrv.key 2048
 * Generate a Certificate Signing Request (CSR) with the same organization, unit, and common name as the CA
    * openssl req -new -key /root/websrv.key -out /root/websrv.csr -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"
+* Transfer the CSR to the CA
+   * Find out the IP address of your CA server, "ip a"
+   * scp /root/websrv.csr root@:10.0.17.51/root/ca
+   * It will ask for the CA server's password, "Ch@mpl@1n!22"
+
+##**Certificate Authority (CA) Step 3**##
+
+* Sign the CSR and create a certificate valid for 1 year
+   * openssl ca -in /root/ca/websrv.csr -out /root/ca/websrv.crt -days 365
+
 
 
 
@@ -124,3 +134,4 @@
 
 **openssl genrsa -out /root/websrv.key 2048**
 **openssl req -new -key /root/websrv.key -out /root/websrv.csr -subj "/O=Joyce310/OU=Joyce310/CN=Joyce310"**
+**scp /root/websrv.csr root@:10.0.17.51/root/ca**
