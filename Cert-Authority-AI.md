@@ -17,9 +17,17 @@
    * In this lab CA is being used to create and manage digital certificates for secure communications between web servers
 * This lab setup involves two hosts :
 
-1. 
+1. Web Server (Host 1), "rocky": Running Apache httpd with a default HTTP URL 
 
-2.
+2. Certificate Authority (Host 2), "CA": A fresh install that will act as the CA
+
+* The CA's role in this lab:
+
+1. Generating its own private key and self-signed certificate
+
+2. Verifying the identity of the web server (Host 1)
+
+3. Issuing a signed digital certificate for the web server
 
 ### **What are the directories for and how are they used**
 
