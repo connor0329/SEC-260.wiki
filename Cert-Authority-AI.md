@@ -43,19 +43,19 @@
 # Deliverables
 Submit as screenshots with descriptions cat outputs from your VMs of:
 
-ca.crt
+### **ca.crt**
 
 <img width="484" alt="image" src="https://github.com/user-attachments/assets/c8aebf00-a83f-4832-a2c8-9174a95614e5" />
 
 * This is the CA's public certificate used to sign and verify server certificates
 
-websrv.key
+### **websrv.key**
 
 <img width="320" alt="image" src="https://github.com/user-attachments/assets/7d0260e6-402f-4457-af73-f66d28c016e0" />
 
 * This is the private key for the web server, which is needed for encrypted communication
 
-websrv.crt 
+### **websrv.crt**
 
 <img width="330" alt="image" src="https://github.com/user-attachments/assets/72f8914f-e9a4-4a45-b982-26d76dbce230" />
 
