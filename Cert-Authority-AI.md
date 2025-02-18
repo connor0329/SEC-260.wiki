@@ -27,13 +27,39 @@
 
 ### **Certificate Authority (CA) Step 3**
 
-* Edit the OpenSSL config file to 
+* Edit the OpenSSL config file to change the file paths as well as disable so unnecessary features:
+   * vi /etc/pki/tls/openssl.cnf
+   * Edit like this:
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/1fd50af3-ee02-4cd8-b297-451ebe9fb916" />
+
+<img width="256" alt="image" src="https://github.com/user-attachments/assets/06002fc0-0ff4-498e-8314-ec1bc96e8cee" />
+
 * Sign the CSR and create a certificate valid for 1 year
    * openssl ca -in /root/ca/websrv.csr -out /root/ca/websrv.crt -days 365
+* Transfer the signed certificate back to the Web Server 
+   * scp /root/ca/websrv.crt root@10.0.17.15:/root/
 
+# Deliverables
+Submit as screenshots with descriptions cat outputs from your VMs of:
 
+ca.crt
 
+<img width="484" alt="image" src="https://github.com/user-attachments/assets/c8aebf00-a83f-4832-a2c8-9174a95614e5" />
 
+* This is the CA's public certificate used to sign and verify server certificates
+
+websrv.key
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/7d0260e6-402f-4457-af73-f66d28c016e0" />
+
+* This is the private key for the web server, which is needed for encrypted communication
+
+websrv.crt 
+
+<img width="330" alt="image" src="https://github.com/user-attachments/assets/72f8914f-e9a4-4a45-b982-26d76dbce230" />
+
+* This certificate was issued by the CA to authenticate the web server
 
 # Important Facts
 
