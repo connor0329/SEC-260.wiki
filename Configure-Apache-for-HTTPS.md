@@ -38,15 +38,21 @@
 
 # Important Facts
 
-### **What directory am i copying my web server certificate to and why**
+### **What directory am I copying my web server certificate to and why**
 
-* 
+* /etc/pki/tls/cerrs is the default directory where SSL/TLS certificates are stored on Rocky Linux
 
-### **What directory am i copying my web server private key to and why**
+### **What directory am I copying my web server private key to and why**
+
+* /etc/pki/tls/private is a restricted directory with limited access to ensure only privileged user (like root) can access the key
+   * The private key is sensitive because it is used to decrypt HTTPS traffic
 
 ### **What is mod_ssl**
 
-### **What allowed us to use**
+* mod_ssl is an Apache module that enables SSL/TLS encryption for your web server, which allows it to serve HTTPS traffic
+   * It enables Apache (httpd) to use SSL/TLS
+   * It allows your certificate and private key to be used for securing connection
+   * It ensures encryption between the client (browser) and your server
 
 ### **How HTTPS works with a Certificate and Private key**
 
