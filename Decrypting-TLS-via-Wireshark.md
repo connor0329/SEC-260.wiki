@@ -66,7 +66,10 @@ A decrypted HTTPS packet captured when I accessed the website 192.168.4.243 cont
 **How it works**
 
 * The SSLKEYLOG environment variable instructs browsers (like Chrome) to export session keys to the specified log file (c:/users/champuser/sslkeylog.log)
-
-### **What is the SSLKEYLOG file capturing**
+   * These keys include "Client Random Values" and "Master Secrets" which are essential for decrypting TLS traffic
+   * Wireshark uses this file to match encrypted network traffic with the correct decryption keys, making HTTPS traffic readable
 
 ### **What is SSL**
+
+* SSL (Secure Sockets Layer) is a protocol designed to provide secure communication over a computer network, specifically for websites using HTTPS
+   * It encrypts traffic transferred between a client (a web browser) and a server to protect sensitive information like passwords, credit card details, and messages
