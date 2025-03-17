@@ -18,6 +18,8 @@
 * Edit the Apache Config file to restrict the header to only display "Apache", not the version number, and remove the footer from error pages
    * vi /etc/httpd/conf/httpd.conf
    * Add "ServerTokens Prod" and "ServerSignature Off" at the end of the file
+* Restart Apache
+   * systemctl restart httpd
 
 ### **Create a Test directory with "hello" and "hi" files inside**
 
@@ -40,7 +42,17 @@
 
 <img width="411" alt="image" src="https://github.com/user-attachments/assets/aaea7655-9988-4504-9689-8fa0d3bc7361" />
 
-### ****
+* Restart Apache
+   * systemctl restart httpd
+
+### **Disable TRACE method for telnet**
+
+* Edit the Apache config file to disable Trace
+   * vi /etc/httpd/conf/httpd.conf
+   * Add at the bottom "TraceEnbale off"
+* Restart Apache
+   * systemctl restart httpd
+
 
 # Deliverables
 
@@ -60,6 +72,9 @@
 
 <img width="285" alt="image" src="https://github.com/user-attachments/assets/30dc00b7-cdcb-4f29-99ba-b36e41d31f7a" />
 
+### **Submit screenshot of 405 Response**
+
+<img width="304" alt="image" src="https://github.com/user-attachments/assets/9eee6de7-7dad-4ee1-97c4-266bc81e768b" />
 
 # Important Information
 
